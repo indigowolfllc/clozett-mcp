@@ -1,0 +1,27 @@
+{
+    "$schema":  "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+    "name":  "app.clozett/clozett",
+    "description":  "Save, find and reuse links, notes, prompts and AI chats across compatible AI assistants.",
+    "title":  "CloZett",
+    "version":  "1.0.3",
+    "websiteUrl":  "https://clozett.app",
+    "icons":  [
+                  {
+                      "src":  "https://clozett.app/icons/icon-192.png",
+                      "mimeType":  "image/png",
+                      "sizes":  [
+                                    "192x192"
+                                ]
+                  }
+              ],
+    "remotes":  [
+                    {
+                        "type":  "streamable-http",
+                        "url":  "https://clozett.app/api/mcp"
+                    }
+                ],
+    "repository":  {
+                       "url":  "https://github.com/indigowolfllc/clozett-mcp",
+                       "source":  "github"
+                   }
+}
