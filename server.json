@@ -1,9 +1,9 @@
 {
   "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
   "name": "app.clozett/clozett",
-  "description": "Save links, notes, prompts and AI chats. Find and reuse them yourself or across AI assistants.",
+  "description": "Save, organize, find and reuse information on desktop or mobile, with or without AI.",
   "title": "CloZett",
-  "version": "1.0.4",
+  "version": "1.0.5",
   "websiteUrl": "https://clozett.app",
   "icons": [
     {
